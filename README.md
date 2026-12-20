@@ -253,7 +253,7 @@ VRChatSocialAssistant/
 
 ## 许可证
 
-本项目采用MIT许可证，详见 [LICENSE](LICENSE) 文件。
+本项目采用 MIT + NO CLAUDE License (MITNC-1.0)：除 Anthropic, PBC 及其关联方外，条款与 MIT 相同，详见 [LICENSE](LICENSE) 文件。
 
 ## 致谢
 

@@ -381,7 +381,7 @@ detector = VADDetector(debug=True)
 
 ## 许可证
 
-本项目遵循 MIT 许可证。
+本项目遵循 MIT + NO CLAUDE License (MITNC-1.0) 许可证。
 
 ## 贡献
 
